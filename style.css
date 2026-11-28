@@ -99,8 +99,15 @@ p { margin: 0 0 12px; }
 @media (max-width: 560px) {
   .skills div { grid-template-columns: 1fr; }
   .hero { padding-top: 40px; }
-  html { scroll-padding-top: 7rem; }
+  html { scroll-padding-top: 6rem; }
+  .nav { gap: 2px 16px; padding-block: 6px; }
+  .nav ul { width: 100%; justify-content: space-between; gap: 0 8px; }
+  .nav ul a { font-size: 0.9rem; }
   .when { white-space: normal; }
+}
+@media (max-width: 350px) {
+  .wrap { padding-inline: 14px; }
+  .nav ul a { font-size: 0.82rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
