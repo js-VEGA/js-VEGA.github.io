@@ -83,32 +83,34 @@
 
       <article class="item">
         <header>
-          <h3>HACCP Recall-Linkage Audit Framework</h3>
+          <h3>Naeil AI Diagnosis: Task-Level AI Exposure for Workers</h3>
+          <p class="when">Sep 2026 – Nov 2026</p>
+        </header>
+        <p class="sub">Employment24 AI Service Hackathon, individual · Participation Award</p>
+        <p>Workers check off the tasks in their own job and see which ones AI could speed up, with a reason for each. Each task is linked to NCS skill units and matching Employment24 training courses. An LLM splits and scores the tasks, and all data comes from Employment24 Open APIs.</p>
+        <ul class="tags" aria-label="Technologies"><li>LLM</li><li>Employment24 Open API</li><li>React</li></ul>
+        <p class="card-links"><a href="https://naeil-ai-jindan.vercel.app/" rel="noopener">Live demo</a> · <a href="https://github.com/js-VEGA/naeil-ai-jindan" rel="noopener">Code</a></p>
+      </article>
+
+      <article class="item">
+        <header>
+          <h3>Linking Food Recalls to HACCP-Certified Products</h3>
           <p class="when">Sep 2026 – Oct 2026</p>
         </header>
-        <p class="sub">Public data contest, individual · planning and data analysis</p>
-        <p>Linked food-safety certification, recall and poisoning data to propose a data-driven inspection rule for after certification.</p>
+        <p class="sub">HACCP Accreditation Agency Public Data Contest, individual · Encouragement Award (3rd overall)</p>
+        <p>Certification and recall data share no common ID, so I matched them by company name, then region, then product. Of 128 recalls from certified companies, 48 (37.5%) were for products the certification did not cover. I proposed publishing license numbers so that a recall can trigger an unannounced inspection automatically.</p>
         <ul class="tags" aria-label="Technologies"><li>Python</li><li>Public APIs</li><li>Record linkage</li></ul>
       </article>
 
       <article class="item">
         <header>
-          <h3>Workation Site Prioritization for Depopulated Regions</h3>
+          <h3>Where to Build Workation Infrastructure First</h3>
           <p class="when">Aug 2026 – Sep 2026</p>
         </header>
-        <p class="sub">Tourism data contest, individual · planning, analysis and development</p>
-        <p>Diagnosed which regions to develop first for workation tourism, using tourism data.</p>
-        <ul class="tags" aria-label="Technologies"><li>Web scraping</li><li>LightGBM</li><li>SHAP</li><li>DiD</li></ul>
-      </article>
-
-      <article class="item">
-        <header>
-          <h3>AI-Exposure Diagnosis Service for Employed Workers</h3>
-          <p class="when">Sep 2026 – Nov 2026</p>
-        </header>
-        <p class="sub">Employment24 AI hackathon, individual · planning and development · Top 10 finalist</p>
-        <p>Built a web service that diagnoses how AI affects each worker's tasks.</p>
-        <ul class="tags" aria-label="Technologies"><li>LLM prompting</li><li>Government OpenAPIs</li></ul>
+        <p class="sub">Korea Tourism Data Lab Contest, individual</p>
+        <p>I collected 801 Tourism Data Lab files covering 89 population-declining areas over 54 months. How developed overnight stays already were had little to do with how fast they were growing, so I placed regions on a 2×2 grid instead of one ranking and picked 13 to invest in first.</p>
+        <ul class="tags" aria-label="Technologies"><li>Selenium</li><li>LightGBM</li><li>SHAP</li><li>DiD</li></ul>
+        <p class="card-links"><a href="https://github.com/js-VEGA/korea-tourism-datalab-2026" rel="noopener">Code</a></p>
       </article>
 
       <article class="item" id="etfriend">
@@ -116,9 +118,9 @@
           <h3>ETFriend: Preference-Based ETF Curation</h3>
           <p class="when">Sep 2024 – Nov 2024</p>
         </header>
-        <p class="sub">NH Investment &amp; Securities Big Data Contest, team of Comit club members</p>
-        <p>Recommended ETFs matched to investor preferences by turning free text into indicator weights.</p>
-        <ul class="tags" aria-label="Technologies"><li>Azure OpenAI</li><li>Weighted scoring</li></ul>
+        <p class="sub">NH Investment &amp; Securities Big Data Contest, team of Comit club members · Led data analysis</p>
+        <p>Users describe their investing style in their own words, and Azure OpenAI reads it as preferences for dividends and volatility. ETFs are then ranked by z-scores of return, volatility and risk, weighted by those preferences.</p>
+        <ul class="tags" aria-label="Technologies"><li>Azure OpenAI</li><li>z-score weighting</li></ul>
       </article>
     </section>
 
@@ -131,7 +133,7 @@
           <p class="when">Aug 2026 – Oct 2026</p>
         </header>
         <p class="sub">2026 Data+AI Creator Camp · South Korea</p>
-        <p>Led a 4-member team on three classification tasks over 119 emergency-call data: caller gender and speaker role from speech (WavLM, TimeResNet50), and symptom type from transcripts (KLUE-RoBERTa).</p>
+        <p>Led a team of four on three classification tasks using calls to Korea's 119 emergency line: caller gender, speaker role and symptom type. For caller gender, my first CNN on cached raw audio hit Google Drive speed and storage limits, so I rebuilt it to read each file once and keep only compact MFCC features. From our mentor I learned to fix the preprocessing first and change one thing at a time when comparing models.</p>
       </article>
 
       <article class="item">
