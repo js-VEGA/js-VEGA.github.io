@@ -92,7 +92,6 @@ p { margin: 0 0 12px; }
 .card-links { margin: 10px 0 0; font-size: 0.9rem; color: var(--muted); }
 
 .plain { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
-.plain .when { margin-left: 8px; }
 
 .more-links { margin-top: 20px; color: var(--muted); }
 
