@@ -111,3 +111,12 @@ p { margin: 0 0 12px; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+@media print {
+  :root {
+    --bg: #ffffff; --surface: #ffffff; --fg: #000000;
+    --muted: #333333; --line: #999999; --accent: #000000; --tag-bg: #eeeeee;
+  }
+  body { font-size: 12pt; }
+  .skip, .top, .links { display: none; }
+  .item { break-inside: avoid; }
+}
