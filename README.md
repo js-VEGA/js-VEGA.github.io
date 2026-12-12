@@ -23,3 +23,7 @@ Then open http://localhost:8000
 Push to `main` and GitHub Pages deploys it automatically.
 
 Found a broken link or layout problem? Please open an issue.
+
+## License
+
+The code (`index.html`, `style.css`, `404.html`) is released under the [MIT License](LICENSE). The written content (text about me, education, projects) is not covered by this license.
